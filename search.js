@@ -26,7 +26,7 @@ function combina(produto, pesquisa){
     return palavras.filter((palavra) => !texto.includes(palavra)).length === 0;
 }
 function home(){
-    location.href = "produtos.html"
+    location.href = "index.html"
 }
 catalogoProdutos.filter((produto) => combina(produto, pesquisA)).forEach((produto) => {
 
