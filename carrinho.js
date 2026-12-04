@@ -11,7 +11,7 @@ const catalogoProdutos = [
     ['Monitor Gamer Curvo ASUS TUF 34', ' 250Hz, 0.5ms, FreeSync Premium, Som Integrado, Preto', 'Monitor', 'R$1999.99', 'Monitor.png']
 ];
 function home(){
-    location.href = "produtos.html"
+    location.href = "index.html"
 }
 catalogoProdutos.filter((produto) => lista.includes(produto[0])).forEach((produto) => {
 
